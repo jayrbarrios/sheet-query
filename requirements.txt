@@ -1,0 +1,8 @@
+# Core engine (deterministic — no LLM needed):
+duckdb>=0.10
+pandas>=2.0
+openpyxl>=3.1
+sqlglot>=22.0
+
+# Only needed for the natural-language ask() path (NL -> SQL via Ollama):
+requests>=2.31
